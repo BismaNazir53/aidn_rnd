@@ -1,0 +1,13 @@
+fastapi[standard]
+uvicorn
+pymongo
+motor
+twilio
+pyjwt
+passlib[bcrypt]
+openai
+aiofiles
+weasyprint
+boto3
+word2number
+pydub
